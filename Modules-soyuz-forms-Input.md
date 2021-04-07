@@ -1,5 +1,5 @@
 # form/Input
 
-| foo | bar |
+| properties | default |
 | --- | --- |
-| baz | bim |
+| className | String |
