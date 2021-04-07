@@ -8,7 +8,11 @@
 | get_collection | {source, query_variables} | get collection from store |
 | push_collection | {source, value, unique} | push collection to storage collection |
 | set_blocks | {value} | set blocks collection |
-| mutation | {} | send data to database |
+| resolve_mutation | {} | send data to database |
 | --- | --- | --- |
-| mutation | {} | send data to database |
+| routerPush | vue router params | vue router wrapper |
+| routerQuery | query object | push query string |
+| routerDelQuery | query keys array | remove query params by keys |
+| --- | --- | --- |
+| run_event | event_slug | run register event |
 
