@@ -9,6 +9,12 @@
 
 ```
 "source_map": {
+  "collection": "name"
+}
+```
+
+```
+"source_map": {
   "click": "content"
 }
 ```
