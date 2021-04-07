@@ -8,4 +8,7 @@
 | get_collection | {source, query_variables} | get collection from store |
 | push_collection | {source, value, unique} | push collection to storage collection |
 | set_blocks | {value} | set blocks collection |
+| mutation | {} | send data to database |
+| --- | --- | --- |
+| mutation | {} | send data to database |
 
