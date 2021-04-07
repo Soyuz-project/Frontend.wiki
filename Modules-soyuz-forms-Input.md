@@ -13,3 +13,9 @@
 }
 ```
 
+```
+"source_map": {
+  "source_path": "pages.0.blocks.2.attrs.content"
+}
+```
+
