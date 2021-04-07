@@ -14,12 +14,14 @@ Set value to indexed collection data (setup from event)
 }
 ```
 
+
 Set value to observable store by path (setup from native_click)
 ```
 "source_map": {
   "click": "content"
 }
 ```
+
 
 Set value to observable store by path (setup directly)
 ```
