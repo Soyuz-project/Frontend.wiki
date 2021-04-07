@@ -1,6 +1,7 @@
 # form/Input
 
-| properties | default |
-| className | String |
-| source_map | Object |
+| properties | default | description |
+| --- | --- |
+| className | String | CSS classes list. |
+| source_map | Object |  Link field to data structure. |
 
