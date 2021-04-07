@@ -1,7 +1,7 @@
 # Available default actions
 
-| Action | Surce | Keys | Description |
-| --- | --- | --- | --- |
-| get | soyuz-store-api.js | source | get data from store when source is store_name.path_to_value or only store_name |
-| set | soyuz-store-api.js | source, value | set data to store |
+| Action | Keys | Description |
+| --- | --- | --- |
+| get | {source} | get data from store, when source is `store_name.path_to_value` or only `store_name` |
+| set | {source, value} | set data to store |
 
