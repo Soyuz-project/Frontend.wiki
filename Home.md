@@ -1,4 +1,3 @@
 Welcome to the Frontend wiki!
 
-http://github.com - automatic!
-[GitHub](http://github.com)
+[Actions](https://github.com/Soyuz-project/Frontend/wiki/Actions)
