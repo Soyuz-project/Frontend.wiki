@@ -2,7 +2,7 @@ Mapping shordcodes
 
 | type | sytax | Description |
 | --- | --- | --- |
-| router | "{router.}" | Map by routing |
+| router | "{router.params.slug}" | Map by routing |
 | collection | "{collection.title}" | Map by looped collection key |
 | this | "{this.output.0}" | Map by target (clicked element or event) |
 | store | "{store.native_click.slug}" | Map by observable store path |
