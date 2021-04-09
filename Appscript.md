@@ -8,11 +8,14 @@ We call all the compounds contained in the shema as appscript.
                                                 └─────────────────┘
                                                ╱         │         ╲
                                               ╱          │          ╲
-                            ┌─────────────────┐ ┌─────────────────┐ ┌─────────────────┐
-                            │     EVENTS      │ │    TEMPLATES    │ │     BLOCKS      │
-                            └─────────────────┘ └─────────────────┘ └─────────────────┘
+                            ┌─────────────────┐ ┌─────────────────┐ ┌───────────────────┐
+                            │ EVENTS LIST     │ │ TEMPLATES LIST  │ │ BLOCKS LIST       │
+                            └─────────────────┘ │ (with blocks as │ │ (for loader only) │
+                                                │ inner elements) │ └───────────────────┘     
+                                                └─────────────────┘ 
 
 ## Rendering
 
+The application is rendered by the `DataFrame` component.
 
 
