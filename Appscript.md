@@ -13,9 +13,12 @@ We call all the compounds contained in the shema as appscript.
                             └─────────────────┘ │ (with blocks as │ │ (for loader only) │
                                                 │ inner elements) │ └───────────────────┘     
                                                 └─────────────────┘ 
+## Events
+
+Events is containers to execute app process separated into READABLE and WRITEABLE types. 
 
 ## Rendering
 
-The application is rendered by the `DataFrame` component.
+The application is rendered by the `DataFrame` component with link to READABLE event.
 
 
