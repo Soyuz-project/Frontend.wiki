@@ -24,7 +24,7 @@ Events list available to application
 
 Blocks list inserted to existed templaes. For examle block (button) from list could be insert to existing footer 
 
-## Application boilerplate
+## sojuzAppShema boilerplate
 
 ```
 {
