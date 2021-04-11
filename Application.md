@@ -1,7 +1,6 @@
 ## Description
 
-Soyuz project is an application rendering engine described by shema. Shema contains a list of events and templates consisting of blocks, while Block is a rendered graphic component.
-We call all the compounds contained in the shema as appscript.
+Soyuz application is described by sojuzAppShema file contains events, templates and blocks
 
                                                 ┌─────────────────┐
                                                 │    APP SHEMA    │
@@ -15,10 +14,28 @@ We call all the compounds contained in the shema as appscript.
                                                 └─────────────────┘ 
 ## Events
 
-Events is containers to execute app process separated into READABLE and WRITEABLE types. 
+Events list available to application 
 
-## Rendering
+## Templates
 
-The application is rendered by the `DataFrame` component with link to READABLE event.
+Events list available to application
 
+## Blocks list
 
+Blocks list inserted to existed templaes. For examle block (button) from list could be insert to existing footer 
+
+## Application boilerplate
+
+```
+{
+  "name": "Application name",
+  "description": "App description (not required),
+  "version": "0.1",
+  "dependencies":["dependent_app_slug"],
+  "type": "plugin",
+  "plugin_slug": "your-application-unique-slug",
+  "events": [],
+  "pages": [],
+  "blocks": []
+}
+```
