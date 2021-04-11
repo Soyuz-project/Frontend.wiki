@@ -39,3 +39,5 @@ Blocks list inserted to existed templaes. For examle block (button) from list co
   "blocks": []
 }
 ```
+## Working examples
+https://github.com/Soyuz-project/App-templates
